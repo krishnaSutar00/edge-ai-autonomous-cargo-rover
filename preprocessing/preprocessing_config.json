@@ -1,0 +1,102 @@
+{
+  "source_pairs": 7436,
+  "annotation_roi_percent_xyxy": [
+    25,
+    55,
+    75,
+    100
+  ],
+  "roi_percentage_rounding": "floor",
+  "purity_threshold_percent": 70,
+  "purity_denominator": "all ROI pixels",
+  "training_crop_percent_xyxy": [
+    0,
+    30,
+    100,
+    100
+  ],
+  "training_size": [
+    224,
+    224
+  ],
+  "training_mode": "RGB",
+  "resize_filter": "Lanczos",
+  "padding_rgb": [
+    0,
+    0,
+    0
+  ],
+  "target_split_ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "sequence_assignment": {
+    "creek": "test",
+    "park-1": "train",
+    "park-2": "train",
+    "park-8": "test",
+    "trail": "test",
+    "trail-10": "validation",
+    "trail-11": "train",
+    "trail-12": "train",
+    "trail-13": "validation",
+    "trail-14": "train",
+    "trail-15": "train",
+    "trail-3": "validation",
+    "trail-4": "train",
+    "trail-5": "train",
+    "trail-6": "train",
+    "trail-7": "test",
+    "trail-9": "train",
+    "village": "train"
+  },
+  "asphalt_anchor_recordings": [
+    "park-2",
+    "park-8",
+    "trail-3"
+  ],
+  "asphalt_retained_by_recording": {
+    "park-2": 81,
+    "park-8": 47,
+    "trail-11": 1,
+    "trail-3": 42
+  },
+  "asphalt_near_duplicate_filter": {
+    "max_original_frame_index_gap": 10,
+    "max_mean_absolute_rgb_thumbnail_difference": 4.0,
+    "training_crop_thumbnail_size": [
+      32,
+      18
+    ]
+  },
+  "non_asphalt_class_cap": 500,
+  "split_class_counts": {
+    "train": {
+      "asphalt": 82,
+      "grass": 350,
+      "gravel": 350,
+      "mulch": 350
+    },
+    "validation": {
+      "asphalt": 42,
+      "grass": 75,
+      "gravel": 75,
+      "mulch": 75
+    },
+    "test": {
+      "asphalt": 47,
+      "grass": 75,
+      "gravel": 75,
+      "mulch": 75
+    }
+  },
+  "training_class_weights": {
+    "asphalt": 3.451219512195122,
+    "grass": 0.8085714285714286,
+    "gravel": 0.8085714285714286,
+    "mulch": 0.8085714285714286
+  },
+  "weight_formula": "training_total / (number_of_classes * class_training_count)",
+  "seed": 42
+}
